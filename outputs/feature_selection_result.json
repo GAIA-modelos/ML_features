@@ -1,0 +1,267 @@
+{
+  "mutual_information": {
+    "feature_0": 0.0,
+    "feature_1": 0.10778152617107142,
+    "feature_2": 1.0,
+    "feature_3": 0.19972649299363596,
+    "feature_4": 0.06663456491419686,
+    "feature_5": 0.1341947636382762,
+    "feature_6": 0.0,
+    "feature_7": 0.0,
+    "feature_8": 0.0,
+    "feature_9": 0.2890899135410624,
+    "feature_10": 0.0,
+    "feature_11": 0.14484802922472464,
+    "feature_12": 0.08533379112833375,
+    "feature_13": 0.6987238764548128,
+    "feature_14": 0.0,
+    "feature_15": 0.07457053949440225,
+    "feature_16": 0.34161579625330624,
+    "feature_17": 0.053817370453066914,
+    "feature_18": 0.1603419309153849,
+    "feature_19": 0.0
+  },
+  "pearson_correlation": {
+    "feature_0": 0.03410096968228534,
+    "feature_1": 0.04716213207545829,
+    "feature_2": 0.5517672784131077,
+    "feature_3": 0.016788585090189757,
+    "feature_4": 0.06267162298736874,
+    "feature_5": 0.00031182604996084847,
+    "feature_6": 0.044443206093238624,
+    "feature_7": 0.041089084221197725,
+    "feature_8": 0.009972832504335779,
+    "feature_9": 0.3619417997598935,
+    "feature_10": 0.045485366087951715,
+    "feature_11": 0.3228021537283343,
+    "feature_12": 0.02965066686928707,
+    "feature_13": 0.4046966325824119,
+    "feature_14": 0.03494406786632299,
+    "feature_15": 0.0006419341520145392,
+    "feature_16": 0.0038877664730392106,
+    "feature_17": 0.02426842618593402,
+    "feature_18": 0.060052024602354426,
+    "feature_19": 0.053463656970208405
+  },
+  "mrmr_ranking": [
+    "feature_2",
+    "feature_13",
+    "feature_9",
+    "feature_16",
+    "feature_18",
+    "feature_11",
+    "feature_3",
+    "feature_5",
+    "feature_12",
+    "feature_1",
+    "feature_4",
+    "feature_15",
+    "feature_17",
+    "feature_7",
+    "feature_6",
+    "feature_19",
+    "feature_14",
+    "feature_8",
+    "feature_0",
+    "feature_10"
+  ],
+  "mrmr_scores": {
+    "feature_2": 0.18393332708980958,
+    "feature_13": 0.08330579547475825,
+    "feature_9": 0.053173269625713004,
+    "feature_16": 0.05457007454631224,
+    "feature_18": 0.027207035561601867,
+    "feature_11": 0.0245257130921396,
+    "feature_3": 0.017487105621491066,
+    "feature_5": 0.013865581578742578,
+    "feature_12": 0.009466083931673197,
+    "feature_1": 0.00963755006200737,
+    "feature_4": 0.0022975011749069903,
+    "feature_15": 0.002635347034473162,
+    "feature_17": 0.00013326911493131456,
+    "feature_7": -0.0028014784339402622,
+    "feature_6": -0.005990755909865023,
+    "feature_19": -0.01005858554993407,
+    "feature_14": -0.011656905448737376,
+    "feature_8": -0.011479710817019014,
+    "feature_0": -0.013798936808021208,
+    "feature_10": -0.018403172681828
+  },
+  "lasso_selected": [
+    "feature_2",
+    "feature_3",
+    "feature_9",
+    "feature_11",
+    "feature_12",
+    "feature_13",
+    "feature_14",
+    "feature_17",
+    "feature_18"
+  ],
+  "lasso_alpha": 0.12148519713259692,
+  "nonlinearity_analysis": {
+    "feature_0": {
+      "pearson_sq": 0.001162876133272144,
+      "mi": 0.0,
+      "ratio": 0.0,
+      "is_nonlinear": false
+    },
+    "feature_1": {
+      "pearson_sq": 0.0022242667019029714,
+      "mi": 0.01982461470746255,
+      "ratio": 8.91287622982171,
+      "is_nonlinear": false
+    },
+    "feature_2": {
+      "pearson_sq": 0.3044471295274079,
+      "mi": 0.18393332708980958,
+      "ratio": 0.6041552348183182,
+      "is_nonlinear": false
+    },
+    "feature_3": {
+      "pearson_sq": 0.0002818565893305418,
+      "mi": 0.036736358364299004,
+      "ratio": 130.33701081054414,
+      "is_nonlinear": true
+    },
+    "feature_4": {
+      "pearson_sq": 0.003927732327870886,
+      "mi": 0.012256317223850122,
+      "ratio": 3.120456255339657,
+      "is_nonlinear": false
+    },
+    "feature_5": {
+      "pearson_sq": 9.723548543418556e-08,
+      "mi": 0.024682889354018744,
+      "ratio": 253585.72204079002,
+      "is_nonlinear": false
+    },
+    "feature_6": {
+      "pearson_sq": 0.0019751985678460827,
+      "mi": 0.0,
+      "ratio": 0.0,
+      "is_nonlinear": false
+    },
+    "feature_7": {
+      "pearson_sq": 0.0016883128421366798,
+      "mi": 0.0,
+      "ratio": 0.0,
+      "is_nonlinear": false
+    },
+    "feature_8": {
+      "pearson_sq": 9.945738815953624e-05,
+      "mi": 0.0,
+      "ratio": 0.0,
+      "is_nonlinear": false
+    },
+    "feature_9": {
+      "pearson_sq": 0.13100186641343084,
+      "mi": 0.053173269625713004,
+      "ratio": 0.40589703827053075,
+      "is_nonlinear": false
+    },
+    "feature_10": {
+      "pearson_sq": 0.002068918528154988,
+      "mi": 0.0,
+      "ratio": 0.0,
+      "is_nonlinear": false
+    },
+    "feature_11": {
+      "pearson_sq": 0.10420123045165118,
+      "mi": 0.026642379937705574,
+      "ratio": 0.2556820087119729,
+      "is_nonlinear": false
+    },
+    "feature_12": {
+      "pearson_sq": 0.0008791620457934378,
+      "mi": 0.015695728115421304,
+      "ratio": 17.85305269400108,
+      "is_nonlinear": false
+    },
+    "feature_13": {
+      "pearson_sq": 0.16377936442354368,
+      "mi": 0.1285186073134228,
+      "ratio": 0.7847057392565956,
+      "is_nonlinear": false
+    },
+    "feature_14": {
+      "pearson_sq": 0.0012210878790461868,
+      "mi": 0.0,
+      "ratio": 0.0,
+      "is_nonlinear": false
+    },
+    "feature_15": {
+      "pearson_sq": 4.120794555226256e-07,
+      "mi": 0.013716007432087451,
+      "ratio": 33276.785750265386,
+      "is_nonlinear": false
+    },
+    "feature_16": {
+      "pearson_sq": 1.5114728148887743e-05,
+      "mi": 0.06283452999130512,
+      "ratio": 4157.144849571375,
+      "is_nonlinear": true
+    },
+    "feature_17": {
+      "pearson_sq": 0.0005889565095421281,
+      "mi": 0.009898808002657411,
+      "ratio": 16.807363806228494,
+      "is_nonlinear": false
+    },
+    "feature_18": {
+      "pearson_sq": 0.003606245658841781,
+      "mi": 0.02949222482527114,
+      "ratio": 8.178096224574324,
+      "is_nonlinear": false
+    },
+    "feature_19": {
+      "pearson_sq": 0.0028583626166281137,
+      "mi": 0.0,
+      "ratio": 0.0,
+      "is_nonlinear": false
+    }
+  },
+  "consensus_selected": [
+    "feature_2",
+    "feature_13",
+    "feature_9",
+    "feature_18",
+    "feature_11",
+    "feature_16",
+    "feature_3",
+    "feature_1",
+    "feature_12"
+  ],
+  "consensus_reasoning": {
+    "feature_0": "Descartada del consenso. sin soporte suficiente en los métodos principales. marcada como ruido confirmado por el análisis previo.",
+    "feature_1": "Incluida por consenso. apoyada por 2 método(s): mutual_information, pearson_correlation.",
+    "feature_2": "Incluida por consenso. apoyada por 4 método(s): mutual_information, pearson_correlation, mrmr, lasso. aparece en el top 5 de mRMR. mantiene coeficiente distinto de cero en LASSO.",
+    "feature_3": "Incluida por consenso. apoyada por 2 método(s): mutual_information, lasso. presenta señal no lineal. mantiene coeficiente distinto de cero en LASSO.",
+    "feature_4": "Descartada del consenso. apoyada por 1 método(s): pearson_correlation.",
+    "feature_5": "Descartada del consenso. apoyada por 1 método(s): mutual_information.",
+    "feature_6": "Descartada del consenso. apoyada por 1 método(s): pearson_correlation. marcada como ruido confirmado por el análisis previo.",
+    "feature_7": "Descartada del consenso. sin soporte suficiente en los métodos principales. marcada como ruido confirmado por el análisis previo.",
+    "feature_8": "Descartada del consenso. sin soporte suficiente en los métodos principales. marcada como ruido confirmado por el análisis previo.",
+    "feature_9": "Incluida por consenso. apoyada por 4 método(s): mutual_information, pearson_correlation, mrmr, lasso. aparece en el top 5 de mRMR. mantiene coeficiente distinto de cero en LASSO.",
+    "feature_10": "Descartada del consenso. apoyada por 1 método(s): pearson_correlation. marcada como ruido confirmado por el análisis previo.",
+    "feature_11": "Incluida por consenso. apoyada por 3 método(s): mutual_information, pearson_correlation, lasso. mantiene coeficiente distinto de cero en LASSO.",
+    "feature_12": "Incluida por consenso. apoyada por 2 método(s): mutual_information, lasso. mantiene coeficiente distinto de cero en LASSO.",
+    "feature_13": "Incluida por consenso. apoyada por 4 método(s): mutual_information, pearson_correlation, mrmr, lasso. aparece en el top 5 de mRMR. mantiene coeficiente distinto de cero en LASSO.",
+    "feature_14": "Descartada del consenso. apoyada por 1 método(s): lasso. marcada como ruido confirmado por el análisis previo. mantiene coeficiente distinto de cero en LASSO.",
+    "feature_15": "Descartada del consenso. sin soporte suficiente en los métodos principales.",
+    "feature_16": "Incluida por consenso. apoyada por 2 método(s): mutual_information, mrmr. presenta señal no lineal. aparece en el top 5 de mRMR.",
+    "feature_17": "Descartada del consenso. apoyada por 1 método(s): lasso. mantiene coeficiente distinto de cero en LASSO.",
+    "feature_18": "Incluida por consenso. apoyada por 4 método(s): mutual_information, pearson_correlation, mrmr, lasso. aparece en el top 5 de mRMR. mantiene coeficiente distinto de cero en LASSO.",
+    "feature_19": "Descartada del consenso. apoyada por 1 método(s): pearson_correlation. marcada como ruido confirmado por el análisis previo."
+  },
+  "noise_features": [
+    "feature_0",
+    "feature_6",
+    "feature_7",
+    "feature_8",
+    "feature_10",
+    "feature_14",
+    "feature_19"
+  ],
+  "summary": "La selección de features compara Mutual Information, Pearson, mRMR y LASSO para capturar señal lineal, no lineal y redundancia. El consenso prioriza variables que superan la mediana de al menos dos métodos y excluye ruido confirmado. Con este criterio, las señales más estables deberían concentrarse en feature_2, feature_13, feature_9, feature_11 y feature_18, mientras que feature_16 queda destacada como candidata no lineal por su MI alta y Pearson prácticamente nulo."
+}
